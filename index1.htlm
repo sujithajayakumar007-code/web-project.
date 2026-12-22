@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+      <h1 id="main" class="title">christmas</h1>
+      <a href="#main1">first paragraph</a><br>
+      <a href="#main1">second paragaph</a><br>
+      
+      <p>santa claus</p>
+      <img src= https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz7PMbqqB_qoUooyq7g52k7jkKO1fhR2VStCbzyt3efA&s=10" alt="santa claus" height="400" width="500">
+      <ul id="main1" type="circle">
+         <li>Santa Claus is a cheerful, beloved figure who brings gifts and joy to children during Christmas.</li>
+         <li>He is traditionally pictured with a long white beard, a red suit with white trim, a black belt, and a matching red cap.</li>
+         <li>Stories say he lives at the North Pole with helpful elves who make toys in his workshop.</li>
+         <li>On Christmas Eve, he rides a sleigh pulled by flying reindeer across the night sky.</li>
+      </ul>
+      <form action="/login" method="post">
+      <lable for="user-id">email</lable>
+      <input id="user-input" type="text" placeholder="enter your email">
+      <button id="button1" onclick="change()">enter</button>
+      <br>
+      <lable for="pass-key">password</lable>
+      <input type="password" id="pass-key" name="secret" required>
+      
+      
+      <script src="script.js"></script>
+  </body>
+</html>

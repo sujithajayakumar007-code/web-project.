@@ -1,0 +1,29 @@
+p{
+  font-size: x-large;
+  font-weight: 200;
+  font-style: italic;
+  
+  box-sizing: border-box;
+  text-align: center;
+  border-style: double;
+  border-width: 5px;
+  border-radius: 10px
+}
+h1{
+  color: crimson;
+  text-align: center;
+  font-size: 50px;
+}
+.styling{
+  font-family: fantasy;
+}
+body{
+  background-color: lightgreen;
+}
+#button1{
+  color: red;
+  padding:7px;
+  border-style:solid;
+  border-radius: 10px;
+
+}
